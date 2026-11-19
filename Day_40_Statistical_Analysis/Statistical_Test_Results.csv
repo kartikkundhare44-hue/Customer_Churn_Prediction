@@ -1,0 +1,4 @@
+Research Question,Test,Test Statistic,P-value,Result at 0.05
+Do monthly charges differ by churn status?,Welch's t-test,7.4718,1.1030741103632162e-13,Statistically significant
+Is contract type associated with churn?,Chi-square test,661.8832,1.8787924928822208e-144,Statistically significant
+Is internet service associated with churn?,Chi-square test,70.4079,3.490688446290913e-15,Statistically significant

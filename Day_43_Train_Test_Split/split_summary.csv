@@ -1,0 +1,4 @@
+Dataset,Total_Customers,Churn_Customers,Non_Churn_Customers,Churn_Percentage
+Original,8000,1440,6560,18.0
+Training,6400,1152,5248,18.0
+Testing,1600,288,1312,18.0

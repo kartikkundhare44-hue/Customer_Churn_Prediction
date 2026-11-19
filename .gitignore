@@ -1,0 +1,39 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary files
+*.tmp
+~$*.docx
+
+# System files
+.DS_Store
+Thumbs.db
+# Exclude datasets until their source is verified
+data/raw/
+data/processed/
+
+# Exclude customer-level datasets
+Day_38_Data_Cleaning/cleaned_customer_churn.csv
+Day_41_Feature_Engineering/feature_engineered_data.csv
+
+# Exclude potentially sensitive model files
+models/
+# Keep original notebook backups private
+Notebook_Backup/
+# Exclude incomplete notebook
+/notebooks/01_EDA.ipynb
+
+# Exclude notebook backups
+/Notebook_Backup/

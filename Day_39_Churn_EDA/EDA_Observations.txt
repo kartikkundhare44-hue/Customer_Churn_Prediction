@@ -1,0 +1,67 @@
+CUSTOMER CHURN EDA - BUSINESS OBSERVATIONS
+==================================================
+
+Total customers: 8,000
+Customers churned: 1,440
+Overall churn rate: 18.00%
+
+1. CHURN BY TENURE
+ TenureGroup  Customers  ChurnRate
+ 0–12 months       1603      27.07
+13–24 months       2297      20.72
+25–48 months       2813      14.26
+49–72 months       1287      10.02
+
+2. CHURN BY CONTRACT TYPE
+                Customers  ChurnRate
+ContractType                        
+Month-to-month       4441      27.83
+One year             1944       7.41
+Two year             1615       3.72
+
+3. MONTHLY CHARGES
+       count   mean  median
+Churn                      
+No      6560  84.07    88.2
+Yes     1440  88.09    90.6
+
+4. CHURN BY PAYMENT METHOD
+                           Customers  ChurnRate
+PaymentMethod                                  
+Electronic check                2736      22.11
+Credit card (automatic)         2134      16.59
+Mailed check                    1130      16.11
+Bank transfer (automatic)       2000      14.95
+
+5. CHURN BY INTERNET SERVICE
+                 Customers  ChurnRate
+InternetService                      
+Fiber optic           3427      21.86
+DSL                   2459      16.14
+5G Home               1299      15.55
+No                     815      11.29
+
+6. CHURN BY COMPLAINT STATUS
+                 Customers  ChurnRate
+ComplaintRaised                      
+Yes                    514      49.42
+No                    7486      15.84
+
+7. SUPPORT CALLS BY CHURN STATUS
+       AverageSupportCalls  MedianSupportCalls
+Churn                                         
+No                    0.56                 0.0
+Yes                   0.90                 1.0
+
+8. SATISFACTION BY CHURN STATUS
+       AverageSatisfaction  MedianSatisfaction
+Churn                                         
+No                    3.56                 4.0
+Yes                   2.85                 3.0
+
+9. CHURN BY SENIOR CITIZEN STATUS
+               Customers  ChurnRate
+SeniorCitizen                      
+0                   6746      17.39
+1                   1254      21.29
+
