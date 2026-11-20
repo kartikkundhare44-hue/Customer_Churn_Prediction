@@ -1,0 +1,4 @@
+Model,Best CV F1-Score,Best Parameters
+Logistic Regression,0.5274312948670327,"{'classifier__C': 0.1, 'classifier__class_weight': 'balanced', 'classifier__solver': 'lbfgs'}"
+Decision Tree,0.4297739474412605,"{'classifier__criterion': 'entropy', 'classifier__max_depth': 10, 'classifier__min_samples_leaf': 4, 'classifier__min_samples_split': 10}"
+Random Forest,0.549424360080581,"{'classifier__n_estimators': 100, 'classifier__min_samples_split': 10, 'classifier__min_samples_leaf': 2, 'classifier__max_depth': 15, 'classifier__class_weight': 'balanced'}"
