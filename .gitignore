@@ -37,3 +37,8 @@ Notebook_Backup/
 
 # Exclude notebook backups
 /Notebook_Backup/
+# Day 50 final submission - protect customer data and model
+/Day_50_Final_Submission/Complete_Project/data/raw/
+/Day_50_Final_Submission/Complete_Project/data/processed/
+/Day_50_Final_Submission/Complete_Project/models/
+/Day_50_Final_Submission/Complete_Project/reports/customer_churn_predictions.csv

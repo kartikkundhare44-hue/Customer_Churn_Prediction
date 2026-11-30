@@ -1,0 +1,11 @@
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+openpyxl
+reportlab
+python-pptx
+jupyter

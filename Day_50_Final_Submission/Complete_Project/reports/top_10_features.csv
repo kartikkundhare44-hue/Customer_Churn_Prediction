@@ -1,0 +1,11 @@
+Feature,Importance
+Engagement_Score,0.108760
+ContractType_Month-to-month,0.103852
+SatisfactionScore,0.063379
+TotalCharges,0.060968
+TenureMonths,0.059388
+ContractType_Two year,0.056481
+MonthlyCharges,0.050351
+AvgMonthlyDataUsageGB,0.045629
+AvgMonthlyCalls,0.044281
+DaysSinceLastContact,0.043266
